@@ -1,4 +1,5 @@
 # AI Text Tools API
+![API docs](docs.png)
 
 A small FastAPI service with three LLM-powered endpoints, built with the Groq API.
 
